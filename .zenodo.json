@@ -1,0 +1,30 @@
+{
+  "title": "Explicit Complete 4-General Sets in PG(6, 5), PG(4, 9), and PG(4, 7): New Distance-5 Linear Codes and Strength-4 Orthogonal Arrays",
+  "upload_type": "software",
+  "description": "Explicit projective parity-check matrices establishing complete 4-general sets of size 46 in PG(6, 5) ([46, 39, 5]_5 and shortened [45, 38, 5]_5; codetables.de LB 44 -> 46), size 21 in PG(4, 9) (Almost-MDS [21, 16, 5]_9; codetables.de LB 20 -> 21), and size 20 in PG(4, 7) ([20, 15, 5]_7 and shortened [19, 14, 5]_7; codetables.de LB 18 -> 20, matching De Boer 1996), together with equivalent linear strength-4 orthogonal arrays and independent Python and Magma verifiers.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite geometry",
+    "4-general sets",
+    "linear codes",
+    "minimum distance 5",
+    "orthogonal arrays",
+    "projective spaces",
+    "almost MDS codes"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m3-4general-sets-d5-codes/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

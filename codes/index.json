@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "release_id": "156",
+  "slug": "record-m3-4general-sets-d5-codes",
+  "codetables_snapshot_date": "2026-12-13",
+  "constructions": [
+    {
+      "key": "pg6_5_n46",
+      "file": "codes/pg6_5_n46.json",
+      "space": "PG(6, 5)",
+      "code_parameters": "[46, 39, 5]_5",
+      "oa_parameters": "OA(5^7, 46, 5, 4)",
+      "N": 6,
+      "q": 5,
+      "n": 46,
+      "k": 39,
+      "r": 7,
+      "d": 5,
+      "projective_space_size": 19531,
+      "quadruples_verified": 163185,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 44,
+      "codetables_ub_n": 98,
+      "delta_over_codetables": 2,
+      "shortened_codes": [
+        {
+          "n": 45,
+          "k": 38,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 5
+        }
+      ]
+    },
+    {
+      "key": "pg4_9_n21",
+      "file": "codes/pg4_9_n21.json",
+      "space": "PG(4, 9)",
+      "code_parameters": "[21, 16, 5]_9",
+      "oa_parameters": "OA(9^5, 21, 9, 4)",
+      "N": 4,
+      "q": 9,
+      "n": 21,
+      "k": 16,
+      "r": 5,
+      "d": 5,
+      "projective_space_size": 7381,
+      "quadruples_verified": 5985,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 20,
+      "codetables_ub_n": 43,
+      "delta_over_codetables": 1,
+      "shortened_codes": []
+    },
+    {
+      "key": "pg4_7_n20",
+      "file": "codes/pg4_7_n20.json",
+      "space": "PG(4, 7)",
+      "code_parameters": "[20, 15, 5]_7",
+      "oa_parameters": "OA(7^5, 20, 7, 4)",
+      "N": 4,
+      "q": 7,
+      "n": 20,
+      "k": 15,
+      "r": 5,
+      "d": 5,
+      "projective_space_size": 2801,
+      "quadruples_verified": 4845,
+      "is_complete_4general": true,
+      "uncovered_external_points": 0,
+      "codetables_prev_n": 18,
+      "codetables_ub_n": 30,
+      "delta_over_codetables": 2,
+      "shortened_codes": [
+        {
+          "n": 19,
+          "k": 14,
+          "d": 5,
+          "codetables_lb": 4,
+          "codetables_ub": 5
+        }
+      ]
+    }
+  ]
+}

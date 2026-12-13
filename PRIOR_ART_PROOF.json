@@ -1,0 +1,18 @@
+{
+  "verified_at_utc": "2026-12-13T09:40:04Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "codetables.de (Grassl, accessed 2026-12-13): [44,37,5]_5 (Edel–Bierbrauer EB3) so m_3(6,5)>=44, with [46,39]_5 and [45,38]_5 at d=4 (upper bound 5); [20,15,5]_9 (Edel) so m_3(4,9)>=20, with [21,16]_9 at d=4; [20,15]_7 and [19,14]_7 at d=4 on codetables, though De Boer (DCC 9, 1996) reportedly already gave an AMDS [20,15,5]_7. The README discloses this and claims only to match it for q=7.",
+  "sources_checked": [
+    "https://www.codetables.de/BKLC/BKLC.php?q=5&n=46&k=39 (live: d 4-5, Ed2)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=5&n=45&k=38 (live: d 4-5)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=5&n=44&k=37 (live: d=5, EB3)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=9&n=21&k=16 (live: d 4-5)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=20&k=15 (live: d 4-5)",
+    "https://www.codetables.de/BKLC/BKLC.php?q=7&n=19&k=14 (live: d 4-5)",
+    "https://arxiv.org/abs/2305.13838 (Pavese, On 4-general sets in finite projective spaces)",
+    "https://arxiv.org/abs/2610.03272 (Climb problem for 4-general sets in PG(n,4))",
+    "https://mathi.uni-heidelberg.de/~yves/Matritzen/Codes/q=9/[20,15,5]_9.html (Edel [20,15,5]_9)",
+    "https://portal.mardi4nfdi.de/wiki/Publication:679427 (De Boer, Almost MDS codes, DCC 1996)",
+    "https://arxiv.org/abs/2509.25645 (On the equivalence of NMDS codes)"
+  ]
+}
